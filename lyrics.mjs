@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 furry-maimai-fork
 // mods/room/lyrics.mjs
 // 把宿主给的歌词行整理成「逐词 token + 时间 + 关键词颜色」，房间场景只读这份模型。
 // 不依赖宿主内部对象：token 的时间用 line.words 推出来，没有逐字时间就按行均分。

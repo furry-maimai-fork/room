@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 furry-maimai-fork
 // mods/room/client.mjs
 // Folium 歌词动画「房间」：薄荷绿纵深隧道。
 // 背景（渐变 / 流星 / 光点 / 透视地毯 / 暗角 / 颗粒）画在 Canvas2D 上，

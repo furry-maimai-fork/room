@@ -32,6 +32,8 @@ Folia / Folium 的「房间」歌词样式：薄荷绿纵深隧道。背景是�
 
 本模组整体以 **GNU Affero General Public License v3.0** 发布，许可证全文见 [LICENSE](LICENSE)。
 
+Copyright (C) 2026 furry-maimai-fork。
+
 ## 说明
 
 - 纯渲染端：没有 `main` 入口，不声明任何 permission、`embedOrigins` 或 `experimental`。
